@@ -1,7 +1,7 @@
 Submission Header: Problem 1 - High-Precision Bond Pricing Engine\
 Candidate Name: Gudimetla Rohith Gana Veera Manikanta\
 Institution & Roll Identifier: VIT-AP University | 23BCE20077\
-GitHub Repository Link: https://github.com/Rohithgvmg/High-Precision-Bond-Pricing-Engine-\
+GitHub Repository Link: https://github.com/Rohithgvmg/High-Precision-Bond-Pricing-Engine- \
 Target Commit Hash: [Insert Exact 7-to-40 Character SHA]
 
 ### 1. Problem Definition
