@@ -2,7 +2,7 @@ Submission Header: Problem 1 - High-Precision Bond Pricing Engine\
 Candidate Name: Gudimetla Rohith Gana Veera Manikanta\
 Institution & Roll Identifier: VIT-AP University | 23BCE20077\
 GitHub Repository Link: https://github.com/Rohithgvmg/High-Precision-Bond-Pricing-Engine- \
-Target Commit Hash: 89fb1d68a2165ddb985fe8f6d8e0697749c8d8a0
+Target Commit Hash: d733006d1d91e52e93b2f668e0ed2439c38a1c17
 
 ### 1. Problem Definition
 The goal is to build a fast, deterministic fixed-income valuation engine capable of pricing large batches of corporate and government bonds concurrently without floating-point drift or thread contention. Given raw bond contract terms (face value, coupon rate, payment frequency, issue/maturity/settlement dates, and day-count convention) alongside current market yield curves, the engine must generate exact cash-flow schedules, compute accrued interest and clean/dirty prices via discounted cash flows, quantify interest rate risk (Macaulay/Modified duration and convexity), and model price elasticity of demand under market rate shifts.
